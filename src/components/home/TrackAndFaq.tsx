@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Icon } from "@/components/ui-icon";
 import { TrackTicketForm } from "./TrackTicketForm";
 import { FAQS, WA_URL } from "@/constants/home";
@@ -17,6 +18,7 @@ export function TrackAndFaq() {
                 Masukkan nomor register permohonan lelang, penetapan jadwal, permohonan penilaian BMN, atau kutipan risalah lelang untuk melihat status real-time pemrosesan berkas.
               </p>
               <TrackTicketForm />
+              <p className="mt-4 text-body-sm text-on-surface-variant">Belum punya tiket?{" "}<Link href="/buat-tiket" className="font-bold text-primary hover:underline">Ajukan permohonan baru</Link></p>
             </div>
             <div className="mt-8 flex items-center justify-between gap-2 rounded-xl bg-surface-container p-4">
               <div className="flex items-center gap-3">

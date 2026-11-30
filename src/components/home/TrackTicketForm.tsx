@@ -44,6 +44,7 @@ export function TrackTicketForm() {
             <div className="mt-3 space-y-1.5 text-body-sm">
               <p className="font-semibold">Layanan: {state.ticket.service_name}</p>
               {state.ticket.position_note && <p className="text-xs text-on-surface-variant">Posisi: {state.ticket.position_note}</p>}
+              <p className="text-xs text-on-surface-variant">Diperbarui: {new Intl.DateTimeFormat("id-ID", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Jakarta" }).format(new Date(state.ticket.updated_at))} WIB</p>
             </div>
           </div>
         )}

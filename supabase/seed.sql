@@ -4,7 +4,3 @@ insert into public.lots (lot_number, title, description, location, image_url, st
 ('LOT #02-LHK/2025','1 Unit Kendaraan Operasional Roda 4 Dinas Kemenkeu','Lelang Non-Eksekusi Wajib BMN. Kondisi baik, dokumen STNK dan BPKB lengkap siap balik nama pembeli.','Kantor KPKNL Lhokseumawe, Aceh','https://lh3.googleusercontent.com/aida-public/AB6AXuBgE0xXsn5Y4yG0vlNIkC-nVRVEjsuRyd-PDKq-QQ2pWcvhzp9RuvsZGx7t5GjbHYW-X1kYWVWI0b584o8VOSJEwB7q22HVdCCxPt9ghWK6iMftUs4m6aZ6xr7lF7oPOWrH3QcUiIhuzBI1wZPGaBCxqjvw1WEup08ARSoc4Ei4OfV3suxq8yvk-iG69pBophJuDfpSvRL6U7M8I8kEQW0dJkbcZwZdOu6wyME_C5w','closed',89500000,20000000,now()+interval '5 days',true),
 ('LOT #03-LHK/2025','Rumah Tinggal Hunian Nyaman SHM 320 m²','Lelang Eksekusi Pengadilan Negeri. Kawasan tenang, akses jalan aspal 6 meter, bebas banjir.','Muara Dua, Kota Lhokseumawe, Aceh','https://lh3.googleusercontent.com/aida-public/AB6AXuDeNodazD6w5k7zLPC2Hxaik8GwUc07tZIyFRqDkyqWekFl6Bn3krT7TXXn9j61QBpAlZdbaSJyqxXxKU-RRCY6dmAsy-XcTppbjOD65GtnL8yTo0X1_UVY1xGm1OScXJAQ-6RKquNfFi4shm6_5ZDgiS0_Ogc0Lu-HUQjgMHXYbnf1oCSGw3JNT8xU3AofVY4PXMP2ARgUjMLpnLt2DW4IatFhgTYuRHdYDyeJvdg','open',675000000,135000000,now()+interval '7 days',true)
 on conflict (lot_number) do nothing;
-
-insert into public.service_tickets (ticket_number, service_name, status, position_note) values
-('KPKNL-LHK-2025-0891','Permohonan Kutipan Risalah Lelang','Sedang Diproses','Verifikasi Seksi Hukum dan Informasi (estimasi 1 hari kerja)')
-on conflict (ticket_number) do nothing;

@@ -42,8 +42,8 @@ export function Contact() {
           <div className={cardBase}>
             <div>
               <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-surface-container-lowest/20 text-surface"><Icon name="call" className="text-2xl" /></div>
-              <span className="text-label-sm font-semibold uppercase text-tertiary-fixed">Telepon Kantor</span>
-              <p className="mt-1 font-headline text-headline-sm font-bold text-surface">(0645) 6316000</p>
+              <span className="text-label-sm font-semibold uppercase text-tertiary-fixed">Kontak Kantor &amp; Pusat</span>
+              <p className="mt-1 font-headline text-headline-sm font-bold text-surface">(0645) 631600</p>
               <p className="mt-1 text-body-sm text-on-primary-container">Call Center Kemenkeu: 134 (Senin - Jumat 08.00 - 16.00 WIB)</p>
             </div>
             <span className="mt-4 text-label-sm text-on-primary-container">Layanan Pengaduan &amp; Informasi</span>
@@ -52,7 +52,7 @@ export function Contact() {
             <div>
               <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-surface-container-lowest/20 text-surface"><Icon name="location_on" className="text-2xl" /></div>
               <span className="text-label-sm font-semibold uppercase text-tertiary-fixed">Alamat Kantor</span>
-              <p className="mt-1 font-bold text-surface">Jl. Teuku Hamzah Bendahara, Mon Geudong, Depan Ex-Kantor Bupati Aceh Utara</p>
+              <p className="mt-1 font-bold text-surface">Jl. Teuku Hamzah Bendahara No. 1</p>
               <p className="mt-1 text-body-sm text-on-primary-container">Simpang Empat, Banda Sakti, Kota Lhokseumawe, Aceh (24351)</p>
             </div>
             <a href="https://maps.google.com/?q=KPKNL+Lhokseumawe" target="_blank" rel="noopener noreferrer" className="mt-4 text-label-sm font-bold text-tertiary-fixed-dim hover:underline">Buka Petunjuk Arah →</a>
