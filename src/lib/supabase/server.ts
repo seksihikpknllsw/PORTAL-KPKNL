@@ -1,4 +1,4 @@
-import { createServerClient } from "@supabase/ssr";
+import { createServerClient, type CookieOptions } from "@supabase/ssr";
 import { cookies } from "next/headers";
 
 export function isSupabaseConfigured() {
@@ -13,7 +13,7 @@ export async function createClient() {
     {
       cookies: {
         getAll: () => cookieStore.getAll(),
-        setAll(items) {
+        setAll(items: { name: string; value: string; options: CookieOptions }[]) {
           try {
             items.forEach(({ name, value, options }) => cookieStore.set(name, value, options));
           } catch {
