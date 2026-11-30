@@ -1,0 +1,10 @@
+-- Data contoh untuk pengembangan (jalankan manual, jangan di production)
+insert into public.lots (lot_number, title, description, location, image_url, status, limit_value, deposit, deadline, is_published) values
+('LOT #01-LHK/2025','Tanah & Bangunan Komersial SHM 450 m² Strategis','Lelang Eksekusi Hak Tanggungan. Lokasi tepat di jalur arteri perdagangan pusat kota Lhokseumawe.','Banda Sakti, Kota Lhokseumawe, Aceh','https://lh3.googleusercontent.com/aida-public/AB6AXuBO3xcE86al-R4Zbc4-UlHhe1ZKi8nDMZJdmKpvohLnyEl_1IBrG475Hz2wh0dhDH7-sRicWM4p_1VWlO56IfyWsiTA-RiQtfWA2VG33RsEQj-R55p1k_iS0ysP7wKgVLBWIJI2gAVVipU6yt4JrCRMaJQ9DsP-27B5UkVAdzPMymo1X6vYyRliPjLlz_D18y8Xj3rQMVHnzjdAj2zToM9MbONganQf0qEeMP3UB1M','open',1450000000,300000000,now()+interval '3 days',true),
+('LOT #02-LHK/2025','1 Unit Kendaraan Operasional Roda 4 Dinas Kemenkeu','Lelang Non-Eksekusi Wajib BMN. Kondisi baik, dokumen STNK dan BPKB lengkap siap balik nama pembeli.','Kantor KPKNL Lhokseumawe, Aceh','https://lh3.googleusercontent.com/aida-public/AB6AXuBgE0xXsn5Y4yG0vlNIkC-nVRVEjsuRyd-PDKq-QQ2pWcvhzp9RuvsZGx7t5GjbHYW-X1kYWVWI0b584o8VOSJEwB7q22HVdCCxPt9ghWK6iMftUs4m6aZ6xr7lF7oPOWrH3QcUiIhuzBI1wZPGaBCxqjvw1WEup08ARSoc4Ei4OfV3suxq8yvk-iG69pBophJuDfpSvRL6U7M8I8kEQW0dJkbcZwZdOu6wyME_C5w','closed',89500000,20000000,now()+interval '5 days',true),
+('LOT #03-LHK/2025','Rumah Tinggal Hunian Nyaman SHM 320 m²','Lelang Eksekusi Pengadilan Negeri. Kawasan tenang, akses jalan aspal 6 meter, bebas banjir.','Muara Dua, Kota Lhokseumawe, Aceh','https://lh3.googleusercontent.com/aida-public/AB6AXuDeNodazD6w5k7zLPC2Hxaik8GwUc07tZIyFRqDkyqWekFl6Bn3krT7TXXn9j61QBpAlZdbaSJyqxXxKU-RRCY6dmAsy-XcTppbjOD65GtnL8yTo0X1_UVY1xGm1OScXJAQ-6RKquNfFi4shm6_5ZDgiS0_Ogc0Lu-HUQjgMHXYbnf1oCSGw3JNT8xU3AofVY4PXMP2ARgUjMLpnLt2DW4IatFhgTYuRHdYDyeJvdg','open',675000000,135000000,now()+interval '7 days',true)
+on conflict (lot_number) do nothing;
+
+insert into public.service_tickets (ticket_number, service_name, status, position_note) values
+('KPKNL-LHK-2025-0891','Permohonan Kutipan Risalah Lelang','Sedang Diproses','Verifikasi Seksi Hukum dan Informasi (estimasi 1 hari kerja)')
+on conflict (ticket_number) do nothing;
