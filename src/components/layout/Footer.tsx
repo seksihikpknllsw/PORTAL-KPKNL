@@ -57,7 +57,7 @@ export function Footer() {
           <h3 className="mb-2 font-headline text-headline-sm">Maklumat Pelayanan</h3>
           <div className="space-y-2 rounded-xl bg-surface-container-lowest p-4 shadow-[0_2px_6px_rgba(0,95,172,0.04)]">
             <p className="text-body-sm leading-snug">&ldquo;Memberikan pelayanan kekayaan negara dan lelang secara profesional, transparan, dan bebas dari gratifikasi.&rdquo;</p>
-            <span className="block text-label-sm font-bold text-primary">#KPKNLHebat #KemenkeuTerpercaya</span>
+            <span className="block text-label-sm font-bold text-primary">#KPKNLHebat #KemenkeuTepercaya</span>
           </div>
         </div>
       </div>

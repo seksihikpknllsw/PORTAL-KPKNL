@@ -11,10 +11,10 @@ export function Services() {
             <Icon name="domain" className="text-base" />Layanan Utama Kami
           </div>
           <h2 className="text-headline-md font-extrabold tracking-tight text-on-surface md:text-headline-lg">
-            Solusi Pengelolaan Kekayaan &amp; Lelang Negara Terpercaya
+            Solusi Pengelolaan Kekayaan &amp; Lelang Negara Tepercaya
           </h2>
           <p className="mt-2 leading-relaxed text-on-surface-variant">
-            KPKNL Lhokseumawe menyelenggarakan empat pilar mandat DJKN untuk satuan kerja kementerian/lembaga, perbankan, dan masyarakat umum di 6 Kabupaten/Kota di Aceh.
+            KPKNL Lhokseumawe menyelenggarakan empat pilar mandat DJKN untuk satuan kerja kementerian/lembaga, perbankan, dan masyarakat umum di 10 Kabupaten/Kota di Aceh.
           </p>
         </div>
 
