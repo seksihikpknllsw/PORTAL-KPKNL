@@ -9,8 +9,9 @@ export const HERO_IMAGE =
 export const NAV = [
   { label: "Home", href: "/" },
   { label: "Layanan", href: "#layanan" },
-  { label: "FAQ", href: "#faq" },
-  { label: "Lacak Tiket", href: "#lacak-tiket" },
+  // { label: "FAQ", href: "#faq" },
+  { label: "FAQ", href: "https://www.djkn.kemenkeu.go.id/faq" },
+  // { label: "Lacak Tiket", href: "#lacak-tiket" },
   { label: "Kontak Kami", href: "#kontak" },
 ];
 
