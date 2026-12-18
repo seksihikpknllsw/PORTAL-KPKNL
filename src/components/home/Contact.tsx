@@ -29,8 +29,8 @@ export function Contact() {
                 </svg>
                 </div>
               <span className="text-label-sm font-semibold uppercase text-tertiary-fixed">WhatsApp Resmi</span>
-              <p className="mt-1 font-headline text-headline-sm font-bold text-surface">+62 852-5996-7220</p>
-              <p className="mt-1 font-headline text-headline-sm font-bold text-surface">+62 821-6481-4600</p>
+              <p className="mt-1 font-headline text-headline-xs font-bold text-surface">+62 852-5996-7220</p>
+              {/* <p className="mt-1 font-headline text-headline-xs font-bold text-surface">+62 821-6481-4600</p> */}
               <p className="mt-1 text-body-sm text-on-primary-container">Konsultasi cepat via Chatbot &amp; Petugas APT</p>
             </div>
             <span className="mt-4 text-label-sm font-bold text-secondary-fixed">Buka Chat WhatsApp →</span>
@@ -46,7 +46,7 @@ export function Contact() {
                 </svg>
                 </div>
               <span className="text-label-sm font-semibold uppercase text-tertiary-fixed">Instagram Resmi</span>
-              <p className="mt-1 font-headline text-headline-sm font-bold text-surface">@kpknl_lhokseumawe</p>
+              <p className="mt-1 font-headline text-headline-xs font-bold text-surface">@kpknl_lhokseumawe</p>
               <p className="mt-1 text-body-sm text-on-primary-container">Katalog foto aset &amp; pengumuman agenda lelang</p>
             </div>
             <span className="mt-4 text-label-sm font-bold text-tertiary-fixed">Kunjungi Profil IG →</span>
@@ -55,7 +55,7 @@ export function Contact() {
             <div>
               <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-surface-container-lowest/20 text-surface"><Icon name="call" className="text-2xl" /></div>
               <span className="text-label-sm font-semibold uppercase text-tertiary-fixed">Kontak Kantor &amp; Pusat</span>
-              <p className="mt-1 font-headline text-headline-sm font-bold text-surface">(0645) 631600</p>
+              <p className="mt-1 font-headline text-headline-xs font-bold text-surface">(0645) 631600</p>
               <p className="mt-1 text-body-sm text-on-primary-container">Call Center Kemenkeu: 134 (Senin - Jumat 08.00 - 16.00 WIB)</p>
             </div>
             <span className="mt-4 text-label-sm text-on-primary-container">Layanan Pengaduan &amp; Informasi</span>
@@ -64,7 +64,7 @@ export function Contact() {
             <div>
               <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-surface-container-lowest/20 text-surface"><Icon name="location_on" className="text-2xl" /></div>
               <span className="text-label-sm font-semibold uppercase text-tertiary-fixed">Alamat Kantor</span>
-              <p className="mt-1 font-bold text-surface">Jl. Teuku Hamzah Bendahara No. 1</p>
+              <p className="mt-1 font-headline text-headline-xs font-bold text-surface">Jl. Teuku Hamzah Bendahara No. 1</p>
               <p className="mt-1 text-body-sm text-on-primary-container">Simpang Empat, Banda Sakti, Kota Lhokseumawe, Aceh (24351)</p>
             </div>
             <a href="https://maps.google.com/?q=KPKNL+Lhokseumawe" target="_blank" rel="noopener noreferrer" className="mt-4 text-label-sm font-bold text-tertiary-fixed-dim hover:underline">Buka Petunjuk Arah →</a>
