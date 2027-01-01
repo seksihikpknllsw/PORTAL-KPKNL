@@ -16,7 +16,7 @@ export default async function HomePage() {
       <Hero lot={liveLot} />
       <Services />
       {/* <LotHighlights lots={lots} /> */}
-      {/* <TrackAndFaq /> */}
+      <TrackAndFaq />
       <Contact />
     </>
   );

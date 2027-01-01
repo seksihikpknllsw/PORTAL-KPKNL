@@ -33,9 +33,9 @@ export function Hero({ lot }: { lot?: Lot }) {
             <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-surface md:text-headline-xl">
               PASEE LAYAN
             </h1>
-            <h2 className="text-[32px] font-extrabold leading-tight tracking-tight text-surface md:text-headline-xl">
+            <h4 className="text-[24px] font-extrabold leading-tight tracking-tight text-surface md:text-headline-xl">
               Portal Akses, Sistem Edukasi &amp; Layanan
-            </h2>
+            </h4>
             <p className="max-w-2xl text-body-lg leading-relaxed text-on-primary-container">
               Memberikan kepastian hukum, transparansi, dan akuntabilitas dalam lelang negara, pengelolaan aset, penilaian, dan pengurusan piutang negara di wilayah Aceh.
             </p>

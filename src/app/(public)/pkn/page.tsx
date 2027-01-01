@@ -169,7 +169,7 @@ export default function PknPage() {
               <h3 className="mb-6 text-lg font-bold text-blue-950">Alur Permohonan</h3>
               <ol className="relative border-l-2 border-blue-200 pl-6">
                 {[
-                  ["Pilih layanan", "Pilih jenis layanan PKKNL yang sesuai kebutuhan."],
+                  ["Pilih layanan", "Pilih jenis layanan KPKNL yang sesuai kebutuhan."],
                   ["Siapkan persyaratan", "Lengkapi dan periksa seluruh dokumen persyaratan."],
                   ["Ajukan permohonan", "Sampaikan permohonan melalui kanal atau aplikasi yang ditetapkan."],
                   ["Verifikasi", "Petugas melakukan pemeriksaan kelengkapan dan validasi berkas."],

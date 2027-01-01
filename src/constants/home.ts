@@ -11,7 +11,7 @@ export const NAV = [
   { label: "Layanan", href: "#layanan" },
   // { label: "FAQ", href: "#faq" },
   { label: "FAQ", href: "https://www.djkn.kemenkeu.go.id/faq", target: "_blank" },
-  // { label: "Lacak Tiket", href: "#lacak-tiket" },
+  { label: "Lacak Tiket", href: "#lacak-tiket" },
   { label: "Kontak Kami", href: "#kontak" },
 ];
 
