@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Icon } from "@/components/ui-icon";
 import { SERVICES } from "@/constants/home";
 
@@ -27,7 +28,11 @@ export function Services() {
                 <div>
                   <div className="mb-4 flex items-center justify-between">
                     <div className={`flex h-14 w-14 items-center justify-center rounded-xl bg-surface-container transition-colors ${gold ? "text-tertiary group-hover:bg-tertiary-fixed-dim group-hover:text-on-tertiary-fixed" : "text-primary group-hover:bg-primary group-hover:text-on-primary"}`}>
-                      <Icon name={s.icon} className="text-3xl" />
+                      {"iconImage" in s && s.iconImage ? (
+                        <Image src={s.iconImage} alt="" width={40} height={40} />
+                      ) : (
+                        <Icon name={s.icon} className="text-3xl" />
+                      )}
                     </div>
                     <span className={`rounded-full bg-surface-container-high px-2.5 py-0.5 text-label-sm font-semibold ${gold ? "text-tertiary" : "text-primary"}`}>{s.badge}</span>
                   </div>

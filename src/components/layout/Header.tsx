@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Icon } from "@/components/ui-icon";
 import { NAV } from "@/constants/home";
 
@@ -7,8 +8,8 @@ export function Header() {
     <header className="fixed top-0 z-50 w-full bg-surface-container-lowest/90 shadow-[0_1px_8px_rgba(0,95,172,0.06)] backdrop-blur-xl">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-margin-mobile lg:px-margin-desktop">
         <Link href="/" className="flex items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-primary-container text-on-primary shadow-sm">
-            <Icon name="account_balance" className="text-2xl" />
+          <div className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-lg bg-white shadow-sm">
+            <Image src="/images/logo-djkn.png" alt="Logo DJKN" width={44} height={44} className="object-contain" />
           </div>
           <div className="flex flex-col">
             <span className="font-headline text-headline-sm leading-tight tracking-tight text-primary">KPKNL LHOKSEUMAWE</span>
@@ -21,6 +22,8 @@ export function Header() {
             <Link
               key={item.label}
               href={item.href}
+              target={item.target}
+              rel={item.target === "_blank" ? "noopener noreferrer" : undefined}
               aria-current={i === 0 ? "page" : undefined}
               className={`rounded-lg px-3 py-2 text-label-lg transition-all ${
                 i === 0
@@ -49,7 +52,7 @@ export function Header() {
             </summary>
             <div className="absolute right-0 mt-3 w-52 rounded-xl bg-surface-container-lowest p-2 shadow-xl">
               {NAV.map((item) => (
-                <Link key={item.label} href={item.href} className="block rounded-lg px-3 py-2 text-label-lg text-on-surface hover:bg-surface-container-low">
+                <Link key={item.label} href={item.href} target={item.target} rel={item.target === "_blank" ? "noopener noreferrer" : undefined} className="block rounded-lg px-3 py-2 text-label-lg text-on-surface hover:bg-surface-container-low">
                   {item.label}
                 </Link>
               ))}

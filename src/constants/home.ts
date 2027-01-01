@@ -10,7 +10,7 @@ export const NAV = [
   { label: "Home", href: "/" },
   { label: "Layanan", href: "#layanan" },
   // { label: "FAQ", href: "#faq" },
-  { label: "FAQ", href: "https://www.djkn.kemenkeu.go.id/faq" },
+  { label: "FAQ", href: "https://www.djkn.kemenkeu.go.id/faq", target: "_blank" },
   // { label: "Lacak Tiket", href: "#lacak-tiket" },
   { label: "Kontak Kami", href: "#kontak" },
 ];
@@ -23,13 +23,13 @@ export const STATS = [
 ];
 
 export const SERVICES = [
-  { icon: "account_balance", badge: "BMN & Aset", title: "Pengelolaan Kekayaan Negara", href: "#layanan-bmn", accent: "primary",
+  { icon: "account_balance", iconImage: "/images/logo-djkn.png", badge: "BMN & Aset", title: "Pengelolaan Kekayaan Negara", href: "/pkn", accent: "primary",
     text: "Pelayanan optimalisasi pemanfaatan, penetapan status penggunaan, pengawasan, serta pemindahtanganan Barang Milik Negara (BMN) yang transparan dan akuntabel." },
-  { icon: "query_stats", badge: "Valuasi Resmi", title: "Penilaian", href: "#layanan-penilaian", accent: "gold",
+  { icon: "query_stats", iconImage: "/images/logo-djkn.png",badge: "Valuasi Resmi", title: "Penilaian", href: "/penilaian", accent: "gold",
     text: "Penilaian independen dan profesional terhadap properti, tanah, bangunan, maupun aset non-properti untuk penaksiran nilai limit lelang dan pemanfaatan BMN." },
-  { icon: "assignment_turned_in", badge: "PUPN Aceh", title: "Piutang Negara", href: "#layanan-piutang", accent: "primary",
+  { icon: "assignment_turned_in", iconImage: "/images/logo-djkn.png", badge: "PUPN Aceh", title: "Piutang Negara", href: "/piutang", accent: "primary",
     text: "Pengurusan piutang macet instansi pemerintah, penagihan, penertiban surat paksa, hingga penyelesaian hak tagih keuangan negara secara persuasif dan yuridis." },
-  { icon: "gavel", badge: "e-Auction Daring", title: "Lelang", href: "#highlight-lelang", accent: "gold",
+  { icon: "gavel", iconImage: "/images/logo-djkn.png", badge: "e-Auction Daring", title: "Lelang", href: "/lelang", accent: "gold",
     text: "Penyelenggaraan lelang eksekusi, lelang non-eksekusi wajib, dan lelang sukarela berbasis daring secara objektif, kompetitif, dan berkekuatan hukum tetap." },
 ];
 
